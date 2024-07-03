@@ -102,6 +102,6 @@ Let's Encrypt, DigiCert, GlobalSignなど
 - 自分自身で署名した証明書で、開発やテスト用途に使用  
 - 信頼性は低いため、公開環境では推奨されない  
 - ブラウザが警告を出すので、利用者が不審がって、サイトの信頼性が落ちる  
-how to. 
+how to  
 [自己署名証明書（オレオレ証明書）によるHTTPSローカル環境の構築](https://qiita.com/taitai22_1/items/019845da881733d522c2)  
 [OpenSSL で SSL 自己証明書を発行する手順](https://weblabo.oscasierra.net/openssl-gencert-1/)  
