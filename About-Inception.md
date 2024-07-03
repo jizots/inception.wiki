@@ -27,11 +27,26 @@ MacやWindowsのDockerEngineにはLinuxOSが搭載されいる、という感じ
 つまり、「私はMac」「うちはWin」「ワイはDebian」みたいな時に、OSの違いを乗り越えて、Docker上（同じ環境の上）で開発や確認ができる。  
 
 # Dockerで利用する技術
-## image
+[Docker を理解するためのポイント:「Docker よくわからない」を終わりにする本](https://zenn.dev/suzuki_hoge/books/2022-03-docker-practice-8ae36c33424b59/viewer/2-1-points)  
 ## container
+特定のコマンドを実行するために作られる、**ホストマシン上の隔離された領域**のこと。　　
+仮想マシン的な機能、という理解で大きな問題はない。　例えば、コンテナの中で、ゲストOSとは異なるverのpythonをインストールして、プログラムを実行することもできる。　　
+実際は、LinuxのNamespaceという機能で分離された１プロセスでしかない。　　
+　　
+## image
+コンテナを立ち上げるためのパッケージで、OSのようなもの、追加でインストールされているソフトなどが全て含まれている。
+imageがあれば、インターネット通信を切ってもコンテナを立ち上げることができる。
+次のような情報が含まれています。
+- ベース（ディストリビューションのようなもの）はなにか
+- なにをインストール（Pythonやwordpressなど）してあるか
+- 環境変数（wordpressを立ち上げるためのユーザー情報など）はどうなっているか
+- どういう設定ファイルを配置しているか
+- デフォルト命令（wordpress startなど）はなにか
+  
+## Dockerfile
+
 ## docker volume
 ## docker network
-## Dockerfile
 ## docker-compose
 
 # SSL/TLS
