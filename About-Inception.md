@@ -26,7 +26,7 @@ MacやWindowsのDockerEngineにはLinuxOSが搭載されいる、という感じ
 - 同じ環境を他のハードでも再現しやすい  
 つまり、「私はMac」「うちはWin」「ワイはDebian」みたいな時に、OSの違いを乗り越えて、Docker上（同じ環境の上）で開発や確認ができる。  
 
-# Dockerで利用する技術
+# Dockerで利用する技術、ポイント
 [Docker を理解するためのポイント:「Docker よくわからない」を終わりにする本](https://zenn.dev/suzuki_hoge/books/2022-03-docker-practice-8ae36c33424b59/viewer/2-1-points)  
 ## container
 特定のコマンドを実行するために作られる、**ホストマシン上の隔離された領域**のこと。  
