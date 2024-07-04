@@ -4,8 +4,6 @@ https://login.42.fr/ にアクセスする.
 作成したサイトにアクセスできる. 
 
 # Dockerとはなにか
-[仮想化とは:「Docker よくわからない」を終わりにする本](https://zenn.dev/suzuki_hoge/books/2022-03-docker-practice-8ae36c33424b59/viewer/1-2-virtualization)  
-[仕組みと使い方がわかる Docker&Kubernetesのきほんのきほん](https://amzn.to/4eK0uVv)  
 ## 仮想化の技術の1つ
 - ホスト型仮想化(VM/VertualBox/etc.)
 - ハイパーバイザー型仮想化
@@ -14,7 +12,7 @@ https://login.42.fr/ にアクセスする.
 Born2BeRootでは、ホスト型仮想化（ホストOS > 仮想化ソフトウエア > **ゲストOS**　> ゲスト用ソフト）を利用していた。  
 Dockerはコンテナ型仮想化（ホストOS > 仮想化ソフトウエア > ゲスト用ソフト）という感じ。  
   
-## ホスト型とコンテナ型の”違い”と””メリット”
+## ホスト型とコンテナ型の”違い”と”メリット”
 ### 違い
 - コンテナ型仮想化(Docker)では、ゲストOSが不要  
 え、じゃあなんのOSで動いてるの？というと、ホストOSが持っているLinuxカーネルを間借りして動いている。  
@@ -26,8 +24,11 @@ MacやWindowsのDockerEngineにはLinuxOSが搭載されいる、という感じ
 - 同じ環境を他のハードでも再現しやすい  
 つまり、「私はMac」「うちはWin」「ワイはDebian」みたいな時に、OSの違いを乗り越えて、Docker上（同じ環境の上）で開発や確認ができる。  
 
+## Ref
+[仮想化とは:「Docker よくわからない」を終わりにする本](https://zenn.dev/suzuki_hoge/books/2022-03-docker-practice-8ae36c33424b59/viewer/1-2-virtualization)  
+[仕組みと使い方がわかる Docker&Kubernetesのきほんのきほん](https://amzn.to/4eK0uVv)  
+
 # Dockerで利用する技術、ポイント
-[Docker を理解するためのポイント:「Docker よくわからない」を終わりにする本](https://zenn.dev/suzuki_hoge/books/2022-03-docker-practice-8ae36c33424b59/viewer/2-1-points)  
 ## container
 特定のコマンドを実行するために作られる、**ホストマシン上の隔離された領域**のこと。  
 仮想マシン的な機能、という理解で大きな問題はない。　例えば、コンテナの中で、ゲストOSとは異なるverのpythonをインストールして、プログラムを実行することもできる。  
@@ -48,6 +49,9 @@ imageがあれば、インターネット通信を切ってもコンテナを立
 ## docker volume
 ## docker network
 ## docker-compose
+
+## Ref
+[Docker を理解するためのポイント:「Docker よくわからない」を終わりにする本](https://zenn.dev/suzuki_hoge/books/2022-03-docker-practice-8ae36c33424b59/viewer/2-1-points)  
 
 # SSL/TLS
 ## 目的
@@ -102,6 +106,7 @@ Let's Encrypt, DigiCert, GlobalSignなど
 - 自分自身で署名した証明書で、開発やテスト用途に使用  
 - 信頼性は低いため、公開環境では推奨されない  
 - ブラウザが警告を出すので、利用者が不審がって、サイトの信頼性が落ちる  
-how to  
+## Ref  
 [自己署名証明書（オレオレ証明書）によるHTTPSローカル環境の構築](https://qiita.com/taitai22_1/items/019845da881733d522c2)  
-[OpenSSL で SSL 自己証明書を発行する手順](https://weblabo.oscasierra.net/openssl-gencert-1/)  
+[OpenSSL で SSL 自己証明書を発行する手順](https://weblabo.oscasierra.net/openssl-gencert-1/) 
+[Nginxに自己署名証明書を設定してHTTPS接続してみる](https://qiita.com/ohakutsu/items/814825a76b5299a96661)   
