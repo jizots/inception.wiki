@@ -108,5 +108,5 @@ Let's Encrypt, DigiCert, GlobalSignなど
 - ブラウザが警告を出すので、利用者が不審がって、サイトの信頼性が落ちる  
 ## Ref  
 [自己署名証明書（オレオレ証明書）によるHTTPSローカル環境の構築](https://qiita.com/taitai22_1/items/019845da881733d522c2)  
-[OpenSSL で SSL 自己証明書を発行する手順](https://weblabo.oscasierra.net/openssl-gencert-1/) 
+[OpenSSL で SSL 自己証明書を発行する手順](https://weblabo.oscasierra.net/openssl-gencert-1/)  
 [Nginxに自己署名証明書を設定してHTTPS接続してみる](https://qiita.com/ohakutsu/items/814825a76b5299a96661)   
