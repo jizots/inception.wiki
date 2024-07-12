@@ -47,6 +47,14 @@ imageがあれば、インターネット通信を切ってもコンテナを立
 ## Dockerfile
 
 ## docker volume
+データ永続化の仕組み。  
+コンテナは頻繁に破棄する前提みたい。ソフトのセキュリティアップデートとかしやすいのかな。  
+なので、データを保管するMariaDBが入ったコンテナも捨てることがある。  
+このとき、コンテナ内にデータがあると、必要なデータも全部消えちゃう。  
+なので、コンテナ上ではなく、ホストPC上にデータ保管場所をもっとこうぜ、みたいなもの。  
+### Volume
+### Bind
+
 ## docker network
 [Compose の ネットワーク機能](https://docs.docker.jp/compose/networking.html)  
 ## docker-compose
