@@ -118,3 +118,4 @@ Let's Encrypt, DigiCert, GlobalSignなど
 ## wordpress
 [wp-cliのインストール](https://wp-cli.org/ja/)  
 [wpのインストール(初期設定)](https://developer.wordpress.org/cli/commands/core/install/)  
+[docker-composeへの記述](https://hub.docker.com/_/wordpress)
