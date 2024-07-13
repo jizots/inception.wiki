@@ -123,12 +123,12 @@ Let's Encrypt, DigiCert, GlobalSignなど
 
 # CLI
 ## nginx
-リストを最新にする→nginxをインストールする→confファイルを要件に合わせる→nginxを起動する
+リストを最新にする→nginxをインストールする→confファイルを要件に合わせる→nginxを起動する  
 [nginxのインストール](https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/)  
 ## mariadb
-リストを最新にする→
+リストを最新にする→  
 ## wordpress
-リストを最新にする→
+リストを最新にする→  
 [wp-cliのインストール](https://wp-cli.org/ja/)  
 [wpのインストール(初期設定)](https://developer.wordpress.org/cli/commands/core/install/)  
 [docker-composeへの記述](https://hub.docker.com/_/wordpress)
