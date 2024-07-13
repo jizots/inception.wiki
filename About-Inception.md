@@ -116,7 +116,7 @@ Let's Encrypt, DigiCert, GlobalSignなど
 - 自分自身で署名した証明書で、開発やテスト用途に使用  
 - 信頼性は低いため、公開環境では推奨されない  
 - ブラウザが警告を出すので、利用者が不審がって、サイトの信頼性が落ちる  
-## Ref  
+### Ref  
 [自己署名証明書（オレオレ証明書）によるHTTPSローカル環境の構築](https://qiita.com/taitai22_1/items/019845da881733d522c2)  
 [OpenSSL で SSL 自己証明書を発行する手順](https://weblabo.oscasierra.net/openssl-gencert-1/)  
 [Nginxに自己署名証明書を設定してHTTPS接続してみる](https://qiita.com/ohakutsu/items/814825a76b5299a96661)   
@@ -124,11 +124,14 @@ Let's Encrypt, DigiCert, GlobalSignなど
 # CLI
 ## nginx
 リストを最新にする→nginxをインストールする→confファイルを要件に合わせる→nginxを起動する  
+### Ref
 [nginxのインストール](https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/)  
 ## mariadb
 リストを最新にする→  
+### Ref
 ## wordpress
 リストを最新にする→  
+### Ref
 [wp-cliのインストール](https://wp-cli.org/ja/)  
 [wpのインストール(初期設定)](https://developer.wordpress.org/cli/commands/core/install/)  
 [docker-composeへの記述](https://hub.docker.com/_/wordpress)
