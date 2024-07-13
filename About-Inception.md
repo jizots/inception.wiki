@@ -46,6 +46,9 @@ imageがあれば、インターネット通信を切ってもコンテナを立
 - デフォルト命令（wordpress startなど）はなにか  
   
 ## Dockerfile
+### .dockerignore
+#### ref
+[.dockerignoreが効かない？.gitignoreとは書き方が違うよ！](https://qiita.com/yucatio/items/f5d23043228cc35fc763)  
 
 ## docker volume
 データ永続化の仕組み。  
