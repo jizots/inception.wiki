@@ -169,3 +169,4 @@ Let's Encrypt, DigiCert, GlobalSignなど
 ## nginx
 リバースプロキシとして機能するんだと思う。  
 [リバースプロキシとは？](https://www.cloudflare.com/ja-jp/learning/cdn/glossary/reverse-proxy/)  
+[remote_addrとかx-forwarded-forとかx-real-ipとか](https://christina04.hatenablog.com/entry/2016/10/25/190000)  
