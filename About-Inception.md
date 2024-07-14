@@ -149,8 +149,10 @@ Let's Encrypt, DigiCert, GlobalSignなど
 [Nginxに自己署名証明書を設定してHTTPS接続してみる](https://qiita.com/ohakutsu/items/814825a76b5299a96661)   
 
 # CLI
+コンテナにはOSしかダウンロードできていない状態から、サイトの表示までを自動化する必要がある。  
+なので、ソフトのインストールや、ソフトの初期設定はコマンドラインなどを駆使してDockerfileや.ymlに記述しなければならない。  
 ## nginx
-リストを最新にする→nginxをインストールする→opensslをインストールする→自己署名証明書を作成する→confファイルを要件に合わせる→nginxを起動する  
+ソフトリストを最新にする→nginxをインストールする→opensslをインストールする→自己署名証明書を作成する→confファイルを要件に合わせる→nginxを起動する  
 ### Ref
 [nginxのインストール](https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/)  
 [自己署名証明書の識別名の入力を自動化1](https://qiita.com/3244/items/780469306a3c3051c9fe#%E8%AD%98%E5%88%A5%E5%90%8D%E3%81%AE%E5%85%A5%E5%8A%9B%E3%82%92%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%99%E3%82%8B)  
