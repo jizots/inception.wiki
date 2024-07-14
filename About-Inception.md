@@ -167,5 +167,5 @@ Let's Encrypt, DigiCert, GlobalSignなど
 
 # 各コンテナの役割
 ## nginx
-リバースプロキシサーバーとして機能するんだと思う。  
+リバースプロキシとして機能するんだと思う。  
 [リバースプロキシとは？](https://www.cloudflare.com/ja-jp/learning/cdn/glossary/reverse-proxy/)  
