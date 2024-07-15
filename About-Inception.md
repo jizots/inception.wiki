@@ -170,6 +170,7 @@ Let's Encrypt, DigiCert, GlobalSignなど
 ## wordpress
 リストを最新にする→  
 ### Ref
+[wordpressのDLと解答](https://developer.wordpress.org/advanced-administration/before-install/howto-install/#step-1-download-and-extract)  
 [wp-cliのインストール](https://wp-cli.org/ja/)  
 [wpのインストール(初期設定)](https://developer.wordpress.org/cli/commands/core/install/)  
 [docker-composeへの記述](https://hub.docker.com/_/wordpress)
