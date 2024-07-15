@@ -168,9 +168,9 @@ Let's Encrypt, DigiCert, GlobalSignなど
 ### Ref
 [MySQLの使い方](https://www.javadrive.jp/mysql/)  
 ## wordpress
-リストを最新にする→  
+リストを最新にする→wgetやphp-fpmのインストール→wpのDLと解凍→wp-cliのDLと解凍  
 ### Ref
-[wordpressのDLと解答](https://developer.wordpress.org/advanced-administration/before-install/howto-install/#step-1-download-and-extract)  
+[wordpressのDLと解凍](https://developer.wordpress.org/advanced-administration/before-install/howto-install/#step-1-download-and-extract)  
 [wp-cliのインストール](https://wp-cli.org/ja/)  
 [wpのインストール(初期設定)](https://developer.wordpress.org/cli/commands/core/install/)  
 [docker-composeへの記述](https://hub.docker.com/_/wordpress)
