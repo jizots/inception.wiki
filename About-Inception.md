@@ -189,9 +189,9 @@ Let's Encrypt, DigiCert, GlobalSignなど
 
 
 # サブジェクト通りにできているかの検証方法
-## A Docker container that contains NGINX with TLSv1.2 or TLSv1.3 only
+* A Docker container that contains NGINX with TLSv1.2 or TLSv1.3 only  
 Dockerfileのinstall記述と``openssl s_client -connect sotanaka.42.fr:443 -tls1_2"``  
-## A Docker container that contains WordPress + php-fpm (it must be installed and configured) only without nginx.
+* A Docker container that contains WordPress + php-fpm (it must be installed and configured) only without nginx.  
 Dockerfileのinstall記述と``nginx``  
-## A Docker container that contains MariaDB only without nginx.
+* A Docker container that contains MariaDB only without nginx.  
 同上  
