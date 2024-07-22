@@ -195,3 +195,10 @@ Dockerfileのinstall記述と``openssl s_client -connect sotanaka.42.fr:443 -tls
 Dockerfileのinstall記述と``nginx``  
 * A Docker container that contains MariaDB only without nginx.  
 同上  
+* A volume that contains your WordPress database.
+管理者画面からイメージファイルをアップロードして、ホストのバインドしたディレクトリからファイルを見にいく感じかな。    
+* A second volume that contains your WordPress website files.  
+新規の記事を作成して、mariadbのデータベースに追加されているかを見に行けばいいと思う。  
+``mariadb``  
+``USE wordpress;``  
+``SELECT ID, post_title, post_content, post_date FROM wp_posts WHERE post_type = 'post' ORDER BY post_date DESC;``  
