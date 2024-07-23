@@ -190,6 +190,11 @@ Let's Encrypt, DigiCert, GlobalSignなど
 
 
 # サブジェクト通りにできているかの検証方法
+* Each service has to run in a dedicated container.  
+.ymlの記述、コンテナを稼働させて``docker container ls -a``で確認  
+* the containers must be built either from the penultimate stable version of Alpine or Debian  
+https://hub.docker.com/_/debian  
+で'stable-2024'で検索して、最新のより1つ古いバージョンであることを確認  
 * A Docker container that contains NGINX with TLSv1.2 or TLSv1.3 only  
 Dockerfileのinstall記述と``openssl s_client -connect sotanaka.42.fr:443 -tls1_2"``  
 * A Docker container that contains WordPress + php-fpm (it must be installed and configured) only without nginx.  
