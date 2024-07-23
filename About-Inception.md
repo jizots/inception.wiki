@@ -176,7 +176,8 @@ Let's Encrypt, DigiCert, GlobalSignなど
 [wordpressのDLと解凍](https://developer.wordpress.org/advanced-administration/before-install/howto-install/#step-1-download-and-extract)  
 [wp-cliのインストール](https://wp-cli.org/ja/)  
 [wpのインストール(初期設定)](https://developer.wordpress.org/cli/commands/core/install/)  
-[docker-composeへの記述](https://hub.docker.com/_/wordpress)
+[docker-composeへの記述](https://hub.docker.com/_/wordpress)  
+[WP-CLIでユーザーを作成する](https://qiita.com/motchi0214/items/b51f5b30b4bd479ff53f)  
 
 # 各コンテナの役割
 ## nginx
@@ -195,7 +196,7 @@ Dockerfileのinstall記述と``openssl s_client -connect sotanaka.42.fr:443 -tls
 Dockerfileのinstall記述と``nginx``  
 * A Docker container that contains MariaDB only without nginx.  
 同上  
-* A volume that contains your WordPress database.
+* A volume that contains your WordPress database.  
 管理者画面からイメージファイルをアップロードして、ホストのバインドしたディレクトリからファイルを見にいく感じかな。    
 * A second volume that contains your WordPress website files.  
 新規の記事を作成して、mariadbのデータベースに追加されているかを見に行けばいいと思う。  
