@@ -211,3 +211,5 @@ Dockerfileのinstall記述と``nginx``
 ``SELECT ID, post_title, post_content, post_date FROM wp_posts WHERE post_type = 'post' ORDER BY post_date DESC;``  
 * A docker-network that establishes the connection between your containers.  
 * Your containers have to restart in case of a crash.  
+* Read about PID 1
+[PID 1問題](https://text.superbrothers.dev/200328-how-to-avoid-pid-1-problem-in-kubernetes/)  
