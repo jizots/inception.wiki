@@ -202,7 +202,8 @@ Dockerfileのinstall記述と``nginx``
 * A Docker container that contains MariaDB only without nginx.  
 同上  
 * A volume that contains your WordPress database.  
-管理者画面からイメージファイルをアップロードして、ホストのバインドしたディレクトリからファイルを見にいく感じかな。    
+[WEBデータとデータベース](https://www.xserver.ne.jp/bizhp/wordpress-mysql/#wordpress%E3%81%AE%E5%BE%A9%E5%85%83%E3%81%AB%E3%81%AF%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%81%AE%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%82%BF%E3%82%82%E5%BF%85%E8%A6%81)  
+管理者画面からイメージファイルをアップロードして、ホストのバインドしたディレクトリからファイルを見にいく感じかな。  
 * A second volume that contains your WordPress website files.  
 新規の記事を作成して、mariadbのデータベースに追加されているかを見に行けばいいと思う。  
 ``mariadb``  
