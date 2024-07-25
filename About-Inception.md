@@ -238,7 +238,7 @@ Dockerfileのinstall記述と``nginx``
 ``docker network ls``で.ymlから作成されたネットワークを確認して
 ``docker network inspect srcs_net_inception``で、接続されてるコンテナを確認する  
 * Your containers have to restart in case of a crash.  
-mariadbのコンテナで、``kill -9 1 x(mariadbd)``を行ってコンテナをクラッシュさせる。  
+wordpressのコンテナで、``kill -9 1 x(php-fpm -d)``を行ってコンテナをクラッシュさせる。  
 [Dockerのrestart policyごとの違いを表でまとめてみる](https://ysk24ok.github.io/2019/08/07/docker_restart_policy.html)  
 * Read about PID 1
 [PID 1問題](https://text.superbrothers.dev/200328-how-to-avoid-pid-1-problem-in-kubernetes/)  
