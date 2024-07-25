@@ -58,14 +58,16 @@ imageを、カスタマイズして生成できる機能（ファイル）。
 inceptionの文脈では、nginxなどは既存のイメージがあるが、既存のイメージは利用できない（debian/alpineのみ可）。  
 　From debian:xx  
 　RUN apt-get nginx(適当)  
-のように記述して、ワガママイメージを生成することになる。  
+のように記述して、ワガママイメージを生成することになる。
+    
 以下は各ソフトの公式Dockerfile。これらを見ると、どんなコマンドでどんな他のソフトもダウンロードしているか少しわかる（ほとんどわからない）  
 [nginx](https://github.com/nginxinc/docker-nginx/blob/a6f7d140744f8b15ff4314b8718b3f022efc7f43/mainline/debian/Dockerfile)  
 [MariaDB](https://github.com/MariaDB/mariadb-docker/blob/11135d071fd1fe355b1f7fa99b9d3b4a59bb5225/11.5-ubi/Dockerfile)  
 [WordPress](https://github.com/docker-library/wordpress/blob/3f1a0cab9f2f938bbc57f5f92ec11eeea4511636/latest/php8.1/apache/Dockerfile)  
 [adminer](https://github.com/TimWolla/docker-adminer/blob/c9c54b18f79a66409a3153a94f629ea68f08647c/4/Dockerfile)  
+  
 ### .dockerignore
-Dockerfileからイメージを生成するときに、2つの目的で利用する。  
+Dockerfileからイメージを生成するときに、.dockerignoreを2つの目的で利用する。  
 まず理解したいのは、イメージを生成する時には、ビルドのルート（~.ymlのあるディレクトリと思えばOK）以下の、全てのデータが一旦転送される、ということ。  
 この時に、イメージの生成に必要のないファイルが含まれていても、問答無用で転送される。  
 これがデータの大きいファイルだったら、イメージ生成のプロセスがムダに遅延することになる。  
@@ -76,7 +78,6 @@ Dockerfileからイメージを生成するときに、2つの目的で利用す
 イメージ生成の時に、本当はイメージに含めたくない、パスワードなどのセンシティブなファイルがあったとする。  
 これを誤って、Dockerfileでコピーや参照しないように、.dockerignoreに記述する。  
 もしも、ignoreされたファイルをイメージに含めようとすると、転送されていないファイルなので、イメージ生成プロセスでエラーになる。  
-#### ref
 [.dockerignoreが効かない？.gitignoreとは書き方が違うよ！](https://qiita.com/yucatio/items/f5d23043228cc35fc763)  
 [.dockerignoreに記載すべきファイルとは](https://shisho.dev/blog/posts/how-to-use-dockerignore/)  
 
