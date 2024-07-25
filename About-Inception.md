@@ -166,6 +166,27 @@ Let's Encrypt, DigiCert, GlobalSignなど
 [OpenSSL で SSL 自己証明書を発行する手順](https://weblabo.oscasierra.net/openssl-gencert-1/)  
 [Nginxに自己署名証明書を設定してHTTPS接続してみる](https://qiita.com/ohakutsu/items/814825a76b5299a96661)   
 
+# 各コンテナの役割
+## nginx
+.phpで動作するサイトについては、wordpressに処理を依頼するリバースプロキシとして機能するんだと思う。  
+それ以外のスタティックなデータに対しては、データをwordpressを介さずに提供する、でいいのかな。  
+inceptionの文脈では、サーバー機能、リバースプロキシ機能を知る、か。    
+[リバースプロキシとは？](https://www.cloudflare.com/ja-jp/learning/cdn/glossary/reverse-proxy/)  
+[remote_addrとかx-forwarded-forとかx-real-ipとか](https://christina04.hatenablog.com/entry/2016/10/25/190000)  
+
+## WordPress
+.phpでソースコードが記述された、サイト作成、管理ソフトウエア。  
+サイト作成で広く利用される。  
+inceptionの文脈では、サイト構築が簡単にできるツールの利用方法を知る、か。  
+[PHPとは─WordPressでの使われ方を解説](https://kinsta.com/jp/knowledgebase/what-is-php/)  
+.php形式の
+## [MariaDB](MariaDBとは？MySQLとの違いや、特徴・強み)
+データベースソフトウエア。
+リレーショナル型データベースで、一般的にはテキスト、数値などの、表対応するような**構造化されたデータ**の保存に利用される。
+inceptionの文脈では、データベースとは何か、どのような利用用途かを知る、か。
+[データベースに直接画像を保存することの メリット・デメリット](https://www.kenschool.jp/blog/?p=6025)  
+[画像データを MySQL に格納するとどうなるか](https://qiita.com/saoyagi2/items/0e59ac576100899b42cc)  
+
 # CLI
 コンテナにはOSしかダウンロードできていない状態から、サイトの表示までを自動化する必要がある。  
 なので、ソフトのダウンロードや初期設定はDockerfileや.ymlに必ず実行するコマンドとして、全て記述しなければならない。  
@@ -192,16 +213,6 @@ Let's Encrypt, DigiCert, GlobalSignなど
 ## Adminer
 [How to download Adminer1](https://unix.stackexchange.com/questions/420668/how-to-download-adminer-with-wget)  
 [How to download Adminer2](https://kinsta.com/jp/blog/adminer/)  
-
-# 各コンテナの役割
-## nginx
-リバースプロキシとして機能するんだと思う。  
-[リバースプロキシとは？](https://www.cloudflare.com/ja-jp/learning/cdn/glossary/reverse-proxy/)  
-[remote_addrとかx-forwarded-forとかx-real-ipとか](https://christina04.hatenablog.com/entry/2016/10/25/190000)  
-
-## MariaDB
-## WordPress
-
 
 # サブジェクト通りにできているかの検証方法
 * Each service has to run in a dedicated container.  
