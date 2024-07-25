@@ -167,20 +167,20 @@ Let's Encrypt, DigiCert, GlobalSignなど
 [Nginxに自己署名証明書を設定してHTTPS接続してみる](https://qiita.com/ohakutsu/items/814825a76b5299a96661)   
 
 # 各コンテナの役割
-## nginx
+## [nginx](https://kinsta.com/jp/knowledgebase/what-is-nginx/)
 .phpで動作するサイトについては、wordpressに処理を依頼するリバースプロキシとして機能するんだと思う。  
 それ以外のスタティックなデータに対しては、データをwordpressを介さずに提供する、でいいのかな。  
 inceptionの文脈では、サーバー機能、リバースプロキシ機能を知る、か。    
 [リバースプロキシとは？](https://www.cloudflare.com/ja-jp/learning/cdn/glossary/reverse-proxy/)  
 [remote_addrとかx-forwarded-forとかx-real-ipとか](https://christina04.hatenablog.com/entry/2016/10/25/190000)  
 
-## WordPress
+## [WordPress](https://online.dhw.co.jp/kuritama/about-wordpress/)
 .phpでソースコードが記述された、サイト作成、管理ソフトウエア。  
 サイト作成で広く利用される。  
 inceptionの文脈では、サイト構築が簡単にできるツールの利用方法を知る、か。  
 [PHPとは─WordPressでの使われ方を解説](https://kinsta.com/jp/knowledgebase/what-is-php/)  
 .php形式の
-## [MariaDB](MariaDBとは？MySQLとの違いや、特徴・強み)
+## [MariaDB](MariaDBとは？MySQLとの違いや、特徴・強み)  
 データベースソフトウエア。
 リレーショナル型データベースで、一般的にはテキスト、数値などの、表対応するような**構造化されたデータ**の保存に利用される。
 inceptionの文脈では、データベースとは何か、どのような利用用途かを知る、か。
@@ -198,7 +198,7 @@ inceptionの文脈では、データベースとは何か、どのような利�
 [自己署名証明書の識別名の入力を自動化1](https://qiita.com/3244/items/780469306a3c3051c9fe#%E8%AD%98%E5%88%A5%E5%90%8D%E3%81%AE%E5%85%A5%E5%8A%9B%E3%82%92%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%99%E3%82%8B)  
 [自己署名証明書の識別名の入力を自動化2](https://kazuhira-r.hatenablog.com/entry/2023/04/15/193035)  
 
-## [MariaDB](https://www.purestorage.com/jp/knowledge/what-is-mariadb.html)
+## MariaDB
 リストを最新にする→mariadbをインストール→mariadbをスタート→データベース、ユーザーなどを作成  
 [MySQLの使い方](https://www.javadrive.jp/mysql/)  
 
@@ -235,6 +235,9 @@ Dockerfileのinstall記述と``nginx``
 ``USE wordpress;``  
 ``SELECT ID, post_title, post_content, post_date FROM wp_posts WHERE post_type = 'post' ORDER BY post_date DESC;``  
 * A docker-network that establishes the connection between your containers.  
+``docker network ls``で.ymlから作成されたネットワークを確認して
+``docker network inspect srcs_net_inception``で、接続されてるコンテナを確認する  
 * Your containers have to restart in case of a crash.  
+
 * Read about PID 1
 [PID 1問題](https://text.superbrothers.dev/200328-how-to-avoid-pid-1-problem-in-kubernetes/)  
