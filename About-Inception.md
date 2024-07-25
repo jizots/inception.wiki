@@ -242,3 +242,6 @@ wordpressのコンテナで、``kill -9 1 x(php-fpm -d)``を行ってコンテ�
 [Dockerのrestart policyごとの違いを表でまとめてみる](https://ysk24ok.github.io/2019/08/07/docker_restart_policy.html)  
 * Read about PID 1
 [PID 1問題](https://text.superbrothers.dev/200328-how-to-avoid-pid-1-problem-in-kubernetes/)  
+* WordPress database, there must be two users  
+* Your volumes will be available in the /home/login/data.  
+* Set up Adminer.  
