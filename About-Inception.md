@@ -166,22 +166,26 @@ Let's Encrypt, DigiCert, GlobalSignなど
 例：nginxの設定ファイル、MariaDBのユーザー設定、Wordpressのユーザーやサイト設定  
 ## nginx
 ソフトリストを最新にする→nginxをインストールする→opensslをインストールする→自己署名証明書を作成する→confファイルを要件に合わせる→nginxを起動する  
-### Ref
+
 [nginxのインストール](https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/)  
 [自己署名証明書の識別名の入力を自動化1](https://qiita.com/3244/items/780469306a3c3051c9fe#%E8%AD%98%E5%88%A5%E5%90%8D%E3%81%AE%E5%85%A5%E5%8A%9B%E3%82%92%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%99%E3%82%8B)  
 [自己署名証明書の識別名の入力を自動化2](https://kazuhira-r.hatenablog.com/entry/2023/04/15/193035)  
-## [mariadb](https://www.purestorage.com/jp/knowledge/what-is-mariadb.html)
+
+## [MariaDB](https://www.purestorage.com/jp/knowledge/what-is-mariadb.html)
 リストを最新にする→mariadbをインストール→mariadbをスタート→データベース、ユーザーなどを作成  
-### Ref
 [MySQLの使い方](https://www.javadrive.jp/mysql/)  
-## wordpress
+
+## WordPress
 リストを最新にする→wgetやphp-fpmのインストール→wpのDLと解凍→wp-cliのDLと解凍  
-### Ref
 [wordpressのDLと解凍](https://developer.wordpress.org/advanced-administration/before-install/howto-install/#step-1-download-and-extract)  
 [wp-cliのインストール](https://wp-cli.org/ja/)  
 [wpのインストール(初期設定)](https://developer.wordpress.org/cli/commands/core/install/)  
 [docker-composeへの記述](https://hub.docker.com/_/wordpress)  
 [WP-CLIでユーザーを作成する](https://qiita.com/motchi0214/items/b51f5b30b4bd479ff53f)  
+
+## Adminer
+[How to download Adminer1](https://unix.stackexchange.com/questions/420668/how-to-download-adminer-with-wget)  
+[How to download Adminer2](https://kinsta.com/jp/blog/adminer/)  
 
 # 各コンテナの役割
 ## nginx
