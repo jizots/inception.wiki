@@ -246,6 +246,17 @@ Dockerfileのinstall記述と``nginx``
 * Your containers have to restart in case of a crash.  
 wordpressのコンテナで、``kill -9 1 x(php-fpm -d)``を行ってコンテナをクラッシュさせる。  
 [Dockerのrestart policyごとの違いを表でまとめてみる](https://ysk24ok.github.io/2019/08/07/docker_restart_policy.html)  
+* recommended to use any hacky patch based on ’tail -f’  
+Dockerfileなどで、コンテナ起動時のスクリプトを確認する。  
+コンテナは、ある目的を持って動作する1つの機能であると考える。  
+そう考えると、``tail -f``のような、コンテナの目的にない動作で、コンテナを存命させることはコンテナの目的を達成してないし、リソースの無駄になる。  
+今回作ったコンテナを目的通りに存命させ続けるデフォルトの方法は、nginx、php-fpm、mariadbなどのプロセスを監視（他のコンテナなどからの接続待機）状態でスタートしておくことである。  
+[個人的に覚えておきたい集 tailコマンド](https://qiita.com/fy406/items/10d61ec9bfb648e0624e)  
+* Of course, using network:  host or --link or links:  is forbidden.  
+セキュリティ懸念や古い方法だから使うなってことか？  
+[いい加減docker-composeでlinksを使うのをやめてnetworkでコンテナ間名前解決をする](https://qiita.com/dyoshikawa/items/05d627b962da35f7d5b6)  
+[ホスト・ネットワークの使用](https://docs.docker.jp/network/host.html)  
+[【Docker Network 第３章】-net = hostオプションを理解する](https://qiita.com/MetricFire/items/b731c84975bd9894748d)  
 * Read about PID 1
 [PID 1問題](https://text.superbrothers.dev/200328-how-to-avoid-pid-1-problem-in-kubernetes/)  
 * WordPress database, there must be two users  
