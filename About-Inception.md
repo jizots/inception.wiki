@@ -175,7 +175,7 @@ inceptionの文脈では、サーバー機能、リバースプロキシ機能�
 [remote_addrとかx-forwarded-forとかx-real-ipとか](https://christina04.hatenablog.com/entry/2016/10/25/190000)  
 
 ## [WordPress](https://online.dhw.co.jp/kuritama/about-wordpress/)
-.phpでソースコードが記述された、サイト作成、管理ソフトウエア。  
+.phpでソースコードが記述された、サイト作成、管理の.phpの集合体。つまり、PIDを持って動作するようなアプリではない。  
 サイト作成で広く利用される。  
 inceptionの文脈では、サイト構築が簡単にできるツールの利用方法を知る、か。  
 [PHPとは─WordPressでの使われ方を解説](https://kinsta.com/jp/knowledgebase/what-is-php/)  
