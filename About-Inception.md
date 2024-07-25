@@ -57,7 +57,7 @@ imageを、カスタマイズして生成できる機能（ファイル）。
   
 inceptionの文脈では、nginxなどは既存のイメージがあるが、既存のイメージは利用できない（debian/alpineのみ可）。  
 　From debian:xx  
-　RUN apt-get nginx(適当)  
+　RUN apt-get install nginx brave(適当)  
 のように記述して、ワガママイメージを生成することになる。
     
 以下は各ソフトの公式Dockerfile。これらを見ると、どんなコマンドでどんな他のソフトもダウンロードしているか少しわかる（ほとんどわからない）  
