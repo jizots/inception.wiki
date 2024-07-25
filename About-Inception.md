@@ -59,11 +59,11 @@ inceptionの文脈では、nginxなどは既存のイメージがあるが、既
 　From debian:xx  
 　RUN apt-get nginx(適当)  
 のように記述して、ワガママイメージを生成することになる。  
-  
-[nginxの公式イメージ](https://github.com/nginxinc/docker-nginx/blob/a6f7d140744f8b15ff4314b8718b3f022efc7f43/mainline/debian/Dockerfile)  
-[MariaDBの公式イメージ](https://github.com/MariaDB/mariadb-docker/blob/11135d071fd1fe355b1f7fa99b9d3b4a59bb5225/11.5-ubi/Dockerfile)  
-[WordPressの公式イメージ](https://github.com/docker-library/wordpress/blob/3f1a0cab9f2f938bbc57f5f92ec11eeea4511636/latest/php8.1/apache/Dockerfile)  
-[adminerの公式イメージ](https://github.com/TimWolla/docker-adminer/blob/c9c54b18f79a66409a3153a94f629ea68f08647c/4/Dockerfile)  
+以下は各ソフトの公式Dockerfile。これらを見ると、どんなコマンドでどんな他のソフトもダウンロードしているか少しわかる（ほとんどわからない）  
+[nginx](https://github.com/nginxinc/docker-nginx/blob/a6f7d140744f8b15ff4314b8718b3f022efc7f43/mainline/debian/Dockerfile)  
+[MariaDB](https://github.com/MariaDB/mariadb-docker/blob/11135d071fd1fe355b1f7fa99b9d3b4a59bb5225/11.5-ubi/Dockerfile)  
+[WordPress](https://github.com/docker-library/wordpress/blob/3f1a0cab9f2f938bbc57f5f92ec11eeea4511636/latest/php8.1/apache/Dockerfile)  
+[adminer](https://github.com/TimWolla/docker-adminer/blob/c9c54b18f79a66409a3153a94f629ea68f08647c/4/Dockerfile)  
 ### .dockerignore
 Dockerfileからイメージを生成するときに、2つの目的で利用する。  
 まず理解したいのは、イメージを生成する時には、ビルドのルート（~.ymlのあるディレクトリと思えばOK）以下の、全てのデータが一旦転送される、ということ。  
