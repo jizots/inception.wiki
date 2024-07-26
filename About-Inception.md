@@ -108,10 +108,12 @@ inceptionではまったポイントは、複数のコンテナのバインド�
 コンテナによってバインド先は分けましょう。  
 
 ## docker network
+[３部: ネットワーク](https://zenn.dev/suzuki_hoge/books/2022-03-docker-practice-8ae36c33424b59/viewer/3-7-network)  
 [Compose の ネットワーク機能](https://docs.docker.jp/compose/networking.html)  
 ## docker-compose
-
-## Ref
+初心者向けチュートリアルでは、コマンドで``docker run xx``から始まり、``docker image build xx``やそれらに付随する、オプション（ポートやパスワード）設定を行っていると思います。  
+docker-composeはそれらのコマンドを、何回も打つのめんどくさいし、1つのファイルにまとめて記述しちゃおう。みたいな機能（ファイル）です。  
+[３部: Docker Compose](https://zenn.dev/suzuki_hoge/books/2022-03-docker-practice-8ae36c33424b59/viewer/3-8-docker-compose)  
 [Docker を理解するためのポイント:「Docker よくわからない」を終わりにする本](https://zenn.dev/suzuki_hoge/books/2022-03-docker-practice-8ae36c33424b59/viewer/2-1-points)  
 
 # SSL/TLS
